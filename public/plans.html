@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Choose your perfect FitForge Gym subscription plan">
+    <title>Subscription Plans — FitForge Gym</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="/" class="nav-brand">
+            <span class="brand-icon"><img src="/images/logo.png" alt="FitForge" style="width:100%;height:100%;object-fit:contain;border-radius:inherit;"></span>
+            FitForge
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/">Home</a></li>
+            <li><a href="/plans.html" class="active">Plans</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="/login.html" class="btn btn-secondary btn-sm">Log In</a>
+            <a href="/register.html" class="btn btn-primary btn-sm">Join Now</a>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+    </nav>
+
+    <!-- ============================================
+         PLANS PAGE CONTENT
+         ============================================ -->
+    <div style="padding-top: calc(var(--nav-height) + var(--space-3xl)); padding-bottom: var(--space-3xl);">
+        <div class="section">
+            <div class="section-header">
+                <span class="section-label">Membership Plans</span>
+                <h2>Choose Your <span class="gradient-text">Perfect Plan</span></h2>
+                <p>Whether you're just getting started or you're a dedicated athlete, we have a plan that's right for you.</p>
+            </div>
+
+            <!-- Plans grid — loaded from API -->
+            <div class="pricing-grid stagger" id="plansContainer">
+                <div class="loading">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature Comparison -->
+        <div class="section" style="margin-top: var(--space-2xl);">
+            <div class="section-header">
+                <h3>Compare <span class="gradient-text">Features</span></h3>
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th style="text-align:center;">Basic</th>
+                            <th style="text-align:center;">Standard</th>
+                            <th style="text-align:center;">Premium</th>
+                            <th style="text-align:center;">VIP Elite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gym Floor Access</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                        </tr>
+                        <tr>
+                            <td>Group Classes</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                        </tr>
+                        <tr>
+                            <td>Personal Trainer</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--success);">2x/week</td>
+                            <td style="text-align:center; color:var(--success);">Dedicated</td>
+                        </tr>
+                        <tr>
+                            <td>Pool & Sauna</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                        </tr>
+                        <tr>
+                            <td>24/7 Access</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                        </tr>
+                        <tr>
+                            <td>Spa & Massage</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--success);">✓</td>
+                        </tr>
+                        <tr>
+                            <td>Guest Passes</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--text-tertiary);">—</td>
+                            <td style="text-align:center; color:var(--success);">2/month</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <div>© 2024 FitForge Gym. All rights reserved.</div>
+            <div>Powered by MongoDB & Express.js</div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="/js/app.js"></script>
+    <script src="/js/plans.js"></script>
+</body>
+</html>

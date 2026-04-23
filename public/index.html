@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="FitForge Gym — Premium fitness management system. Join your perfect plan and transform your fitness journey.">
+    <title>FitForge Gym — Transform Your Fitness Journey</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <a href="/" class="nav-brand">
+            <span class="brand-icon"><img src="/images/logo.png" alt="FitForge" style="width:100%;height:100%;object-fit:contain;border-radius:inherit;"></span>
+            FitForge
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="/login.html" class="btn btn-secondary btn-sm">Log In</a>
+            <a href="/register.html" class="btn btn-primary btn-sm">Join Now</a>
+        </div>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION — Main landing area
+         ============================================ -->
+    <section class="hero">
+        <div class="hero-content">
+            <!-- Left side: text content -->
+            <div class="hero-text animate-fadeInUp">
+                <h1>
+                    Unleash Your
+                    <span class="gradient-text">Full Potential</span>
+                </h1>
+                <p>
+                    Welcome to FitForge — where premium fitness meets smart technology.
+                    Track your progress, manage your membership, and crush your goals
+                    with our state-of-the-art gym management platform.
+                </p>
+                <div class="hero-buttons">
+                    <a href="/register.html" class="btn btn-primary btn-lg">Start Your Journey →</a>
+                    <a href="/plans.html" class="btn btn-secondary btn-lg">View Plans</a>
+                </div>
+
+                <!-- Stats counter -->
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-text">Active Members</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number" data-count="50">0</div>
+                        <div class="stat-text">Expert Trainers</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number" data-count="99">0</div>
+                        <div class="stat-text">% Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right side: floating cards visual -->
+            <div class="hero-visual">
+                <div class="hero-card-stack">
+                    <!-- Floating card 1: Membership status -->
+                    <div class="hero-floating-card" style="animation-delay: 0s;">
+                        <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+                            <div
+                                style="width:44px; height:44px; background:linear-gradient(135deg,#ff6b35,#ff8c5a); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:1.2rem;">
+                                💪</div>
+                            <div>
+                                <div style="font-weight:700; font-size:0.95rem;">Premium Member</div>
+                                <div style="font-size:0.75rem; color:var(--text-tertiary);">Active Plan</div>
+                            </div>
+                        </div>
+                        <div style="display:flex; justify-content:space-between;">
+                            <div>
+                                <div style="font-size:0.7rem; color:var(--text-tertiary); text-transform:uppercase;">
+                                    Days Left</div>
+                                <div
+                                    style="font-family:var(--font-heading); font-weight:800; font-size:1.4rem; color:var(--primary);">
+                                    142</div>
+                            </div>
+                            <div>
+                                <div style="font-size:0.7rem; color:var(--text-tertiary); text-transform:uppercase;">
+                                    Workouts</div>
+                                <div
+                                    style="font-family:var(--font-heading); font-weight:800; font-size:1.4rem; color:var(--accent);">
+                                    87</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating card 2: Check-in status -->
+                    <div class="hero-floating-card" style="animation-delay: 1s;">
+                        <div style="text-align:center;">
+                            <div style="font-size:2rem; margin-bottom:8px;">🔥</div>
+                            <div style="font-weight:700; font-size:0.9rem;">Streak</div>
+                            <div
+                                style="font-family:var(--font-heading); font-weight:900; font-size:2rem; color:var(--primary);">
+                                14</div>
+                            <div style="font-size:0.75rem; color:var(--text-tertiary);">Days in a row!</div>
+                        </div>
+                    </div>
+
+                    <!-- Floating card 3: Today's workout -->
+                    <div class="hero-floating-card" style="animation-delay: 2s;">
+                        <div style="font-weight:700; margin-bottom:12px; font-size:0.9rem;">Today's Activity</div>
+                        <div style="display:flex; gap:12px; margin-bottom:8px;">
+                            <div
+                                style="flex:1; background:rgba(255,107,53,0.1); border-radius:8px; padding:10px; text-align:center;">
+                                <div style="font-size:0.7rem; color:var(--text-tertiary);">Check-in</div>
+                                <div style="font-weight:700; font-size:0.85rem; color:var(--success);">6:30 AM</div>
+                            </div>
+                            <div
+                                style="flex:1; background:rgba(0,212,255,0.1); border-radius:8px; padding:10px; text-align:center;">
+                                <div style="font-size:0.7rem; color:var(--text-tertiary);">Duration</div>
+                                <div style="font-weight:700; font-size:0.85rem; color:var(--accent);">1h 45m</div>
+                            </div>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:6px;">
+                            <span style="color:var(--success); font-size:0.8rem;">●</span>
+                            <span style="font-size:0.8rem; color:var(--text-secondary);">Currently working out</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FEATURES SECTION
+         ============================================ -->
+    <section class="section section-bg section-bg--features" id="features">
+        <div class="section-header">
+            <span class="section-label">Why FitForge</span>
+            <h2>Everything You Need to <span class="gradient-text">Succeed</span></h2>
+            <p>Our platform is built with cutting-edge technology to give you the best gym management experience.</p>
+        </div>
+
+        <div class="features-grid stagger">
+            <div class="feature-card animate-fadeInUp">
+                <div class="feature-icon">📊</div>
+                <h3>Smart Dashboard</h3>
+                <p>Track your membership, attendance, and fitness progress with our intelligent analytics dashboard
+                    powered by MongoDB.</p>
+            </div>
+
+            <div class="feature-card animate-fadeInUp">
+                <div class="feature-icon">🎯</div>
+                <h3>Plan Management</h3>
+                <p>Choose from Basic to VIP Elite plans. Upgrade or downgrade anytime with our flexible subscription
+                    system.</p>
+            </div>
+
+            <div class="feature-card animate-fadeInUp">
+                <div class="feature-icon">✅</div>
+                <h3>Attendance Tracking</h3>
+                <p>Digital check-in & check-out system tracks your gym visits, session duration, and workout frequency
+                    automatically.</p>
+            </div>
+
+            <div class="feature-card animate-fadeInUp">
+                <div class="feature-icon">💳</div>
+                <h3>Payment History</h3>
+                <p>Complete payment tracking with multiple methods — cash, card, UPI, and online. Never lose track of
+                    your transactions.</p>
+            </div>
+
+            <div class="feature-card animate-fadeInUp">
+                <div class="feature-icon">👨‍💼</div>
+                <h3>Admin Portal</h3>
+                <p>Full-featured admin dashboard with member management, revenue analytics, and attendance reports for
+                    gym owners.</p>
+            </div>
+
+            <div class="feature-card animate-fadeInUp">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure Access</h3>
+                <p>JWT-based authentication ensures your data stays safe. Role-based access control for members and
+                    admins.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PRICING SECTION
+         ============================================ -->
+    <section class="section section-bg section-bg--pricing" id="pricing"
+        style="padding-left: var(--space-2xl); padding-right: var(--space-2xl);">
+        <div style="max-width: var(--max-width); margin: 0 auto;">
+            <div class="section-header">
+                <span class="section-label">Pricing Plans</span>
+                <h2>Find Your <span class="gradient-text">Perfect Plan</span></h2>
+                <p>Choose the membership that fits your fitness goals and budget. All plans include full gym access.</p>
+            </div>
+
+            <div class="pricing-grid stagger" id="pricingGrid">
+                <!-- Plans will be loaded dynamically from the API -->
+                <div class="loading">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT / TESTIMONIALS SECTION
+         ============================================ -->
+    <section class="section section-bg section-bg--about" id="about">
+        <div class="section-header">
+            <span class="section-label">About FitForge</span>
+            <h2>More Than Just a <span class="gradient-text">Gym</span></h2>
+            <p>FitForge is a complete gym management ecosystem powered by MongoDB, designed for both members and
+                administrators.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-xl);">
+            <div class="card" style="text-align:center;">
+                <div style="font-size:3rem; margin-bottom: var(--space-md);">🗄️</div>
+                <h3 style="margin-bottom: var(--space-sm);">Powered by MongoDB</h3>
+                <p>Our entire system runs on MongoDB — from user authentication to payment tracking. Fast, flexible, and
+                    scalable NoSQL database for modern applications.</p>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div style="font-size:3rem; margin-bottom: var(--space-md);">⚡</div>
+                <h3 style="margin-bottom: var(--space-sm);">Real-Time Analytics</h3>
+                <p>MongoDB's aggregation pipeline powers our analytics — revenue charts, membership trends, and
+                    attendance reports, all calculated in real time.</p>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div style="font-size:3rem; margin-bottom: var(--space-md);">🔄</div>
+                <h3 style="margin-bottom: var(--space-sm);">Full CRUD Operations</h3>
+                <p>Create, Read, Update, Delete — every entity in our system supports complete CRUD operations backed by
+                    Mongoose models and Express routes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA SECTION
+         ============================================ -->
+    <section class="section-bg section-bg--cta" style="padding: var(--space-3xl) var(--space-2xl); text-align: center;">
+        <div style="max-width: 600px; margin: 0 auto;">
+            <h2 style="margin-bottom: var(--space-md);">Ready to <span class="gradient-text">Get Started?</span></h2>
+            <p style="margin-bottom: var(--space-xl);">Join FitForge today and experience premium fitness management.
+                Your transformation starts here.</p>
+            <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+                <a href="/register.html" class="btn btn-primary btn-lg">Create Free Account</a>
+                <a href="/admin/index.html" class="btn btn-secondary btn-lg">Admin Portal →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+         ============================================ -->
+    <section class="section section-bg section-bg--contact" id="contact">
+        <div class="section-header">
+            <span class="section-label">Get in Touch</span>
+            <h2>Contact <span class="gradient-text">Us</span></h2>
+        </div>
+        <div
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--space-xl); max-width: 900px; margin: 0 auto;">
+            <div class="card" style="text-align:center;">
+                <div style="font-size:2rem; margin-bottom: var(--space-md);">📍</div>
+                <h4 style="margin-bottom: var(--space-sm);">Location</h4>
+                <p>No.30, 1st Main Road, T.Nagar, Chennai - 600017</p>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div style="font-size:2rem; margin-bottom: var(--space-md);">📧</div>
+                <h4 style="margin-bottom: var(--space-sm);">Email</h4>
+                <p>info@fitforge.gym</p>
+            </div>
+            <div class="card" style="text-align:center;">
+                <div style="font-size:2rem; margin-bottom: var(--space-md);">📞</div>
+                <h4 style="margin-bottom: var(--space-sm);">Phone</h4>
+                <p>+91 93633 54783</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="/" class="nav-brand">
+                    <span class="brand-icon"><img src="/images/logo.png" alt="FitForge" style="width:100%;height:100%;object-fit:contain;border-radius:inherit;"></span>
+                    FitForge
+                </a>
+                <p>Premium gym management system powered by MongoDB. Manage members, track payments, and grow your
+                    fitness business.</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Account</h4>
+                <ul class="footer-links">
+                    <li><a href="/login.html">Login</a></li>
+                    <li><a href="/register.html">Register</a></li>
+                    <li><a href="/dashboard.html">Dashboard</a></li>
+                    <li><a href="/plans.html">Plans</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Technology</h4>
+                <ul class="footer-links">
+                    <li><a href="#">MongoDB</a></li>
+                    <li><a href="#">Express.js</a></li>
+                    <li><a href="#">Node.js</a></li>
+                    <li><a href="#">JWT Auth</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>© 2026 FitForge Gym. All rights reserved.</div>
+            <div>Powered by Sapphire Consultancies</div>
+        </div>
+    </footer>
+
+    <!-- Toast container for notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Scripts -->
+    <script src="/js/app.js"></script>
+</body>
+
+</html>

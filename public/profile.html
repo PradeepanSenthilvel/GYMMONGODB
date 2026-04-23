@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile — FitForge Gym</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <a href="/" class="nav-brand">
+            <span class="brand-icon"><img src="/images/logo.png" alt="FitForge" style="width:100%;height:100%;object-fit:contain;border-radius:inherit;"></span>
+            FitForge
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/dashboard.html">Dashboard</a></li>
+            <li><a href="/profile.html" class="active">Profile</a></li>
+            <li><a href="/plans.html">Plans</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button onclick="logout()" class="btn btn-secondary btn-sm">Logout</button>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+    </nav>
+
+    <div style="padding-top: calc(var(--nav-height) + var(--space-xl)); padding-bottom: var(--space-3xl);">
+        <div class="section" style="max-width: 800px;">
+            <div class="page-header">
+                <div>
+                    <h1>My Profile</h1>
+                    <p>Update your personal information and health details</p>
+                </div>
+            </div>
+
+            <form id="profileForm" onsubmit="handleProfileUpdate(event)">
+                <!-- Personal Information -->
+                <div class="card mb-xl">
+                    <div class="card-header">
+                        <h3 class="card-title">👤 Personal Information</h3>
+                    </div>
+                    <div class="card-body">
+                        <div style="display:grid; grid-template-columns: 1fr 1fr; gap: var(--space-md);">
+                            <div class="form-group">
+                                <label for="profileName">Full Name</label>
+                                <input type="text" class="form-control" id="profileName" placeholder="Your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="profileEmail">Email</label>
+                                <input type="email" class="form-control" id="profileEmail" disabled placeholder="Your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="profilePhone">Phone</label>
+                                <input type="tel" class="form-control" id="profilePhone" placeholder="Phone number">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency Contact -->
+                <div class="card mb-xl">
+                    <div class="card-header">
+                        <h3 class="card-title">🚑 Emergency Contact</h3>
+                    </div>
+                    <div class="card-body">
+                        <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--space-md);">
+                            <div class="form-group">
+                                <label for="ecName">Contact Name</label>
+                                <input type="text" class="form-control" id="ecName" placeholder="Emergency contact name">
+                            </div>
+                            <div class="form-group">
+                                <label for="ecPhone">Contact Phone</label>
+                                <input type="tel" class="form-control" id="ecPhone" placeholder="Emergency contact phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="ecRelation">Relation</label>
+                                <input type="text" class="form-control" id="ecRelation" placeholder="e.g., Spouse, Parent">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Health Information -->
+                <div class="card mb-xl">
+                    <div class="card-header">
+                        <h3 class="card-title">❤️ Health Information</h3>
+                    </div>
+                    <div class="card-body">
+                        <div style="display:grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: var(--space-md);">
+                            <div class="form-group">
+                                <label for="healthHeight">Height (cm)</label>
+                                <input type="number" class="form-control" id="healthHeight" placeholder="e.g., 175">
+                            </div>
+                            <div class="form-group">
+                                <label for="healthWeight">Weight (kg)</label>
+                                <input type="number" class="form-control" id="healthWeight" placeholder="e.g., 70">
+                            </div>
+                            <div class="form-group">
+                                <label for="healthBlood">Blood Group</label>
+                                <select class="form-control" id="healthBlood">
+                                    <option value="">Select</option>
+                                    <option value="A+">A+</option>
+                                    <option value="A-">A-</option>
+                                    <option value="B+">B+</option>
+                                    <option value="B-">B-</option>
+                                    <option value="AB+">AB+</option>
+                                    <option value="AB-">AB-</option>
+                                    <option value="O+">O+</option>
+                                    <option value="O-">O-</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="healthConditions">Medical Conditions</label>
+                            <textarea class="form-control" id="healthConditions" placeholder="List any medical conditions or allergies (optional)"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fitness Goals -->
+                <div class="card mb-xl">
+                    <div class="card-header">
+                        <h3 class="card-title">🎯 Fitness Goals</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="form-group">
+                            <label for="goals">Your Goals (comma-separated)</label>
+                            <input type="text" class="form-control" id="goals" placeholder="e.g., Lose weight, Build muscle, Improve stamina">
+                            <p class="form-text">Separate multiple goals with commas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg" id="saveProfileBtn">
+                    Save Changes
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="/js/app.js"></script>
+    <script src="/js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Log in to your FitForge Gym account">
+    <title>Login — FitForge Gym</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- ============================================
+         LOGIN PAGE
+         ============================================ -->
+    <div class="auth-page">
+        <div class="auth-container animate-scaleIn">
+            <div class="auth-card">
+                <!-- Logo and header -->
+                <div class="auth-header">
+                    <a href="/" class="logo">
+                        <span class="brand-icon"><img src="/images/logo.png" alt="FitForge" style="width:100%;height:100%;object-fit:contain;border-radius:inherit;"></span>
+                        FitForge
+                    </a>
+                    <h2>Welcome Back!</h2>
+                    <p>Enter your credentials to access your account</p>
+                </div>
+
+                <!-- Login Form -->
+                <form id="loginForm" onsubmit="handleLogin(event)">
+                    <!-- Email field -->
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                            autocomplete="email"
+                        >
+                    </div>
+
+                    <!-- Password field -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            class="form-control"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                            autocomplete="current-password"
+                        >
+                    </div>
+
+                    <!-- Error message display -->
+                    <div id="loginError" class="form-error" style="display:none; margin-bottom: 1rem; text-align:center;"></div>
+
+                    <!-- Submit button -->
+                    <button type="submit" class="btn btn-primary w-full btn-lg" id="loginBtn">
+                        Log In
+                    </button>
+                </form>
+
+                <!-- Link to register -->
+                <div class="auth-footer">
+                    Don't have an account? <a href="/register.html">Create one here</a>
+                </div>
+
+                <!-- Quick admin login hint -->
+                <div style="margin-top: var(--space-lg); padding: var(--space-md); background: rgba(255,107,53,0.05); border-radius: var(--radius-sm); border: 1px solid rgba(255,107,53,0.15);">
+                    <p style="font-size: 0.78rem; color: var(--text-tertiary); text-align:center;">
+                        🔑 <strong>Admin access:</strong> admin@gym.com / admin123
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="/js/app.js"></script>
+    <script src="/js/auth.js"></script>
+</body>
+</html>

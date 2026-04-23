@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard — FitForge Gym</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <!-- Chart.js for revenue charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="/" class="nav-brand">
+            <span class="brand-icon"><img src="/images/logo.png" alt="FitForge" style="width:100%;height:100%;object-fit:contain;border-radius:inherit;"></span>
+            FitForge
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/admin/index.html" class="active">Dashboard</a></li>
+            <li><a href="/admin/members.html">Members</a></li>
+            <li><a href="/admin/plans.html">Plans</a></li>
+            <li><a href="/admin/payments.html">Payments</a></li>
+            <li><a href="/admin/attendance.html">Attendance</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button onclick="logout()" class="btn btn-secondary btn-sm">Logout</button>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+    </nav>
+
+    <!-- Admin Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-section-title">Main</div>
+            <ul class="sidebar-nav">
+                <li><a href="/admin/index.html" class="active"><span class="nav-icon">📊</span> Dashboard</a></li>
+                <li><a href="/admin/members.html"><span class="nav-icon">👥</span> Members</a></li>
+                <li><a href="/admin/plans.html"><span class="nav-icon">🎯</span> Plans</a></li>
+            </ul>
+            <div class="sidebar-section-title">Tracking</div>
+            <ul class="sidebar-nav">
+                <li><a href="/admin/payments.html"><span class="nav-icon">💳</span> Payments</a></li>
+                <li><a href="/admin/attendance.html"><span class="nav-icon">✅</span> Attendance</a></li>
+            </ul>
+            <div class="sidebar-section-title">Account</div>
+            <ul class="sidebar-nav">
+                <li><a href="/" ><span class="nav-icon">🌐</span> View Website</a></li>
+                <li><a href="#" onclick="logout()"><span class="nav-icon">🚪</span> Logout</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="page-header">
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Welcome back, Admin. Here's your gym overview.</p>
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid stagger" id="statsGrid">
+                <div class="stat-card animate-fadeInUp">
+                    <div class="stat-icon primary">👥</div>
+                    <div class="stat-value" id="statTotalMembers">–</div>
+                    <div class="stat-label">Total Members</div>
+                </div>
+                <div class="stat-card animate-fadeInUp">
+                    <div class="stat-icon success">✅</div>
+                    <div class="stat-value" id="statActiveMembers">–</div>
+                    <div class="stat-label">Active Members</div>
+                </div>
+                <div class="stat-card animate-fadeInUp">
+                    <div class="stat-icon accent">💰</div>
+                    <div class="stat-value" id="statTotalRevenue">–</div>
+                    <div class="stat-label">Total Revenue</div>
+                </div>
+                <div class="stat-card animate-fadeInUp">
+                    <div class="stat-icon warning">🏃</div>
+                    <div class="stat-value" id="statTodayAttendance">–</div>
+                    <div class="stat-label">Today's Check-ins</div>
+                </div>
+            </div>
+
+            <!-- Charts and Recent Activity -->
+            <div class="content-grid">
+                <!-- Revenue Chart -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">📈 Monthly Revenue</h3>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="revenueChart" style="width:100%; max-height:300px;"></canvas>
+                    </div>
+                </div>
+
+                <!-- Recent Members -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">🆕 Recent Members</h3>
+                    </div>
+                    <div class="card-body" id="recentMembersList">
+                        <div class="loading"><div class="spinner"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Stats Row -->
+            <div class="stats-grid" style="margin-top: var(--space-xl); grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
+                <div class="stat-card">
+                    <div class="stat-icon primary">📋</div>
+                    <div class="stat-value" id="statTotalPlans">–</div>
+                    <div class="stat-label">Active Plans</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon warning">⏳</div>
+                    <div class="stat-value" id="statExpiredMembers">–</div>
+                    <div class="stat-label">Expired</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon accent">❄️</div>
+                    <div class="stat-value" id="statFrozenMembers">–</div>
+                    <div class="stat-label">Frozen</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon success">⏰</div>
+                    <div class="stat-value" id="statPendingPayments">–</div>
+                    <div class="stat-label">Pending Payments</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="/js/app.js"></script>
+    <script src="/js/admin.js"></script>
+</body>
+</html>
